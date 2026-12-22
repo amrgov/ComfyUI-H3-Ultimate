@@ -28,7 +28,7 @@ MiniMax H3 视频生成模型的增强节点包，为 ComfyUI 提供自定义富
 
 用户可根据生成需求自由搭配不同采样器，获得最佳的视频生成效果。
 
-![MiniMax H3 工作流示例](https://github.com/amrgov/ComfyUI-H3-Ultimate/raw/main/docs/workflow_screenshot.jpg)
+![MiniMax H3 工作流示例](workflow_screenshot.jpg)
 
 > 上图展示了 MiniMax H3 Ultimate (V3) 与独立提示词框 (V3) 的协作方式：独立提示词框编写含图片胶囊的提示词，输出 `prompt_text` 连接到 Ultimate 节点的 `prompt_input`，实现模块化的提示词管理。
 
